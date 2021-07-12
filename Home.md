@@ -2,6 +2,6 @@
 # Project : Pattern Drawing Bot
 ## Team Members:
 * Chandan Srivastava 
-* Vaiybhav Balachenna
 * Abhishek Kumar
 * Reemak Dawe
+* Vaiybhav Balachenna
